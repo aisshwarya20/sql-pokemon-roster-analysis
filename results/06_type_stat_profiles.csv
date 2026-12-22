@@ -1,0 +1,19 @@
+type_name,strongest_stat,strongest_index,weakest_stat,weakest_index,spread
+Rock,Defense,136.0,Speed,79.0,56.0
+Steel,Defense,139.0,Speed,85.0,54.0
+Fighting,Attack,130.0,Sp. Attack,83.0,46.0
+Fairy,Sp. Defense,118.0,Attack,80.0,37.0
+Psychic,Sp. Attack,116.0,Attack,82.0,35.0
+Flying,Speed,120.0,Defense,87.0,33.0
+Ground,Defense,116.0,Sp. Attack,84.0,33.0
+Fire,Sp. Attack,123.0,Defense,94.0,29.0
+Electric,Sp. Attack,115.0,Defense,87.0,28.0
+Normal,HP,109.0,Defense,84.0,25.0
+Ghost,Sp. Defense,110.0,HP,87.0,23.0
+Dark,Attack,115.0,Sp. Defense,93.0,22.0
+Grass,Sp. Attack,107.0,Speed,91.0,16.0
+Poison,Speed,106.0,Defense,90.0,16.0
+Bug,Sp. Defense,98.0,HP,84.0,14.0
+Dragon,Sp. Attack,117.0,Sp. Defense,105.0,13.0
+Ice,HP,108.0,Speed,97.0,11.0
+Water,HP,104.0,Attack,94.0,9.0

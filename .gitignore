@@ -1,0 +1,4 @@
+# The database is rebuilt by scripts/build_db.py
+data/*.db
+__pycache__/
+.DS_Store

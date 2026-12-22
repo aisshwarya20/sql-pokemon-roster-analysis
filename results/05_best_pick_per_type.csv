@@ -1,0 +1,19 @@
+type_name,best_pick,stat_total,runner_up,runner_up_total,type_average,lead_over_average,pokemon_of_type
+Normal,Slaking,670,Ursaluna,550,469.0,201.0,63
+Dark,Hydreigon,600,Tyranitar,600,503.0,97.0,39
+Dragon,Dragapult,600,Garchomp,600,546.0,54.0,32
+Fighting,Kommo-o,600,Iron Valiant,590,508.0,92.0,41
+Flying,Salamence,600,Dragonite,600,481.0,119.0,56
+Ghost,Dragapult,600,Flutter Mane,570,495.0,105.0,35
+Ground,Garchomp,600,Iron Treads,570,501.0,99.0,37
+Ice,Baxcalibur,600,Iron Bundle,570,504.0,96.0,26
+Psychic,Metagross,600,Iron Boulder,590,495.0,105.0,46
+Rock,Tyranitar,600,Iron Boulder,590,505.0,95.0,39
+Steel,Archaludon,600,Metagross,600,513.0,87.0,35
+Electric,Raging Bolt,590,Sandy Shocks,570,490.0,100.0,36
+Fairy,Iron Valiant,590,Flutter Mane,570,490.0,100.0,28
+Fire,Gouging Fire,590,Iron Moth,570,515.0,75.0,36
+Grass,Iron Leaves,590,Kartana,570,495.0,95.0,56
+Water,Walking Wake,590,Iron Bundle,570,488.0,102.0,74
+Bug,Pheromosa,570,Slither Wing,570,463.0,107.0,47
+Poison,Iron Moth,570,Nihilego,570,489.0,81.0,37
